@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of Artificial Intelligence</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            margin: 0;
+        }
+        header {
+            background: #4a90e2;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            background: white;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4a90e2;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #4a90e2;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>History of Artificial Intelligence</h1>
+</header>
+
+<section>
+    <h2>What Is AI?</h2>
+    <p>
+        Artificial Intelligence (AI) means machines or computers that can think or learn
+        like humans. Examples include voice assistants, robots, and smart apps.
+    </p>
+</section>
+
+<section>
+    <h2>Early Ideas</h2>
+    <p>
+        Long ago, people imagined machines that could think. These ideas came from
+        myths and stories, not science.
+    </p>
+</section>
+
+<section>
+    <h2>Starting of Real AI (1950s)</h2>
+    <p>
+        In the 1950s, computers became strong enough to do math and solve problems.
+        A scientist named Alan Turing asked, “Can machines think?”
+    </p>
+</section>
+
+<section>
+    <h2>The Birth of AI (1956)</h2>
+    <p>
+        In 1956, a group of scientists met at the Dartmouth Conference. They used the
+        term “Artificial Intelligence” for the first time. This was the start of AI as a
+        real field of study.
+    </p>
+</section>
+
+<section>
+    <h2>Growing AI (1960–2000)</h2>
+    <p>
+        Over the years, AI got better. Computers learned to play games, solve problems,
+        and help doctors. But sometimes progress was slow and money ran out.
+    </p>
+</section>
+
+<section>
+    <h2>Modern AI (2000–Today)</h2>
+    <p>
+        Today, AI is everywhere. It helps with phones, cars, medical tools, and more.
+        Modern AI can recognize faces, translate languages, and even create images or text.
+    </p>
+</section>
+
+<footer>
+    <p>© 2025 Simple History of AI</p>
+</footer>
+
+</body>
+</html>
+BY SOFOKLIS   AND ABDULAH AND CHRISTOS
